@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator App | JavaScript Portfolio</title>
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-gray-900 min-h-screen flex items-center justify-center font-sans">
+
+  <div class="bg-gray-800 rounded-2xl shadow-2xl p-6 w-80 border border-gray-700">
+    
+    <div class="mb-4 text-center">
+      <h1 class="text-gray-400 text-sm uppercase tracking-wider font-semibold">Calculator</h1>
+    </div>
+
+    <div id="display" class="bg-gray-900 text-white text-right text-4xl font-mono rounded-lg p-4 mb-4 h-24 flex items-center justify-end overflow-hidden border border-gray-700 shadow-inner">
+      0
+    </div>
+
+    <div class="grid grid-cols-4 gap-3">
+      <button data-action="clear" class="col-span-2 bg-red-500 hover:bg-red-600 active:bg-red-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 shadow-lg shadow-red-500/20">AC</button>
+      <button data-action="delete" class="bg-gray-600 hover:bg-gray-500 active:bg-gray-400 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150">DEL</button>
+      <button data-action="divide" class="bg-orange-500 hover:bg-orange-600 active:bg-orange-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 text-xl">÷</button>
+
+      <button data-value="7" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">7</button>
+      <button data-value="8" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">8</button>
+      <button data-value="9" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">9</button>
+      <button data-action="multiply" class="bg-orange-500 hover:bg-orange-600 active:bg-orange-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 text-xl">×</button>
+
+      <button data-value="4" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">4</button>
+      <button data-value="5" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">5</button>
+      <button data-value="6" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">6</button>
+      <button data-action="subtract" class="bg-orange-500 hover:bg-orange-600 active:bg-orange-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 text-xl">−</button>
+
+      <button data-value="1" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">1</button>
+      <button data-value="2" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">2</button>
+      <button data-value="3" class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">3</button>
+      <button data-action="add" class="bg-orange-500 hover:bg-orange-600 active:bg-orange-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 text-xl">+</button>
+
+      <button data-value="0" class="col-span-2 bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">0</button>
+      <button data-value="." class="bg-gray-700 hover:bg-gray-600 active:bg-gray-500 active:scale-95 text-white rounded-lg py-4 text-xl font-medium transition-all duration-150">.</button>
+      <button data-action="equals" class="bg-green-500 hover:bg-green-600 active:bg-green-700 active:scale-95 text-white rounded-lg py-4 font-semibold transition-all duration-150 text-xl shadow-lg shadow-green-500/20">=</button>
+    </div>
+  </div>
+
+  <div class="fixed bottom-4 text-gray-500 text-xs">
+    Built with HTML, Tailwind CSS & JavaScript
+  </div>
+
+  <script src="src/js/script.js"></script>
+</body>
+</html>
